@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pengumuman Kelulusan SD NEGERI JOGLO 09</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+<style>
+/* Reset & Base Styling */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* BACKGROUND GRADASI CAIR MEWAH (Sunset Royalty Mesh Gradient) */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(-45deg, #4b121a, #801927, #ae2437, #1a0826, #df9e28);
+  background-size: 400% 400%;
+  animation: gradasiBergerakMulus 15s ease infinite;
+  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  color: #2d3748;
+  padding: 20px;
+  overflow-x: hidden;
+  position: relative;
+}
+
+@keyframes gradasiBergerakMulus {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ANIMASI PARTIKEL BINTANG EMAS MELAYANG */
+.bintang-bg {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background: rgba(255, 215, 0, 0.4);
+  border-radius: 50%;
+  pointer-events: none;
+  animation: bintangMelayang 8s linear infinite;
+  z-index: 1;
+}
+
+@keyframes bintangMelayang {
+  0% { transform: translateY(100vh) scale(0.5); opacity: 0; }
+  50% { opacity: 0.8; }
+  100% { transform: translateY(-10vh) scale(1.2); opacity: 0; }
+}
+
+/* CONTAINER UTAMA (Elegant Glassmorphism Card) */
+.container {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  padding: 3rem 2.2rem;
+  border-radius: 28px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45), 
+              inset 0 1px 3px rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  max-width: 460px;
+  width: 100%;
+  text-align: center;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  position: relative;
+  z-index: 10;
+}
+
+h1 {
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: 0.05rem;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, #801927 0%, #1a0826 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 0.5rem;
+  line-height: 1.3;
+}
+
+.sekolah {
+  color: #4a5568;
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 2.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03rem;
+}
+
+/* INPUT GROUP MODERN */
+.input-group {
+  position: relative;
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+.input-group i {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #a0aec0;
+  transition: all 0.3s ease;
+  font-size: 1.1rem;
+}
+
+input {
+  padding: 16px 16px 16px 48px;
+  width: 100%;
+  border: 2px solid #e2e8f0;
+  border-radius: 14px;
+  font-size: 0.95rem;
+  color: #2d3748;
+  background-color: #f7fafc;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  font-weight: 500;
+}
+
+input:focus {
+  border-color: #ae2437;
+  background-color: #ffffff;
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(174, 36, 55, 0.15);
+}
+
+input:focus + i {
+  color: #ae2437;
+}
+
+/* TIMER COUNTDOWN */
+#borderHitungMundur {
+  margin: 1.5rem auto;
+  padding: 1.25rem 1rem;
+  background: linear-gradient(135deg, rgba(247,250,252,0.9) 0%, rgba(237,242,247,0.9) 100%);
+  border-radius: 18px;
+  border: 1px dashed #cbd5e0;
+}
+
+ul {
+  display: flex;
+  justify-content: space-around;
+  list-style: none;
+}
+
+li {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: #718096;
+  font-weight: 700;
+  letter-spacing: 0.05rem;
+}
+
+li span {
+  display: block;
+  font-size: 2.3rem;
+  font-weight: 900;
+  background: linear-gradient(135deg, #4b121a 0%, #ae2437 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  line-height: 1.1;
+  margin-bottom: 4px;
+}
+
+/* TOMBOL LOGIN BERGRADASI ELEGAN */
+.tombol {
+  color: white;
+  padding: 16px 30px;
+  font-size: 1rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #801927 0%, #ae2437 100%);
+  border-radius: 14px;
+  cursor: pointer;
+  width: 100%;
+  margin: 2rem auto 0 auto;
+  box-shadow: 0 6px 20px rgba(174, 36, 55, 0.3);
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.08rem;
+  text-align: center;
+}
+
+.tombol:hover {
+  background: linear-gradient(135deg, #ae2437 0%, #801927 100%);
+  transform: translateY(-2px);
+}
+
+/* HASIL CARD SECTION */
+#borderHasil {
+  margin: 1.5rem auto;
+  padding: 1.75rem;
+  border-radius: 20px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  text-align: left;
+}
+
+#borderHasil h2, #borderHasil h3 {
+  font-size: 0.95rem;
+  color: #4a5568;
+  margin-bottom: 0.9rem;
+  font-weight: 600;
+  border-bottom: 1px solid #edf2f7;
+  padding-bottom: 0.6rem;
+}
+
+#borderHasil h2 span, #borderHasil h3 span {
+  font-weight: 700;
+  color: #1a202c;
+  float: right;
+}
+
+/* STATUS ANIMASI KELULUSAN */
+.container-lulus {
+  text-align: center;
+  margin: 2rem 0 1rem 0;
+  padding-top: 1rem;
+}
+
+.status-lulus {
+  display: inline-block;
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  color: white !important;
+  padding: 10px 32px;
+  border-radius: 50px;
+  font-size: 1.4rem;
+  font-weight: 900;
+  letter-spacing: 0.12rem;
+  box-shadow: 0 8px 20px rgba(56, 239, 125, 0.35);
+  animation: denyutSukses 2s infinite;
+}
+
+.status-tidak {
+  display: inline-block;
+  background: linear-gradient(135deg, #ff416c 0%, #ff4b2b 100%);
+  color: white !important;
+  padding: 10px 32px;
+  border-radius: 50px;
+  font-size: 1.4rem;
+  font-weight: 900;
+  letter-spacing: 0.12rem;
+  box-shadow: 0 8px 20px rgba(255, 75, 43, 0.35);
+}
+
+@keyframes denyutSukses {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.04); }
+  100% { transform: scale(1); }
+}
+
+#fotoSiswa {
+  border-radius: 50%;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  margin-bottom: 1.5rem;
+  border: 5px solid #ffffff;
+  object-fit: cover;
+}
+
+#tampilSKL a {
+  display: block;
+  text-align: center;
+  background: linear-gradient(135deg, #f5af19 0%, #e65c00 100%);
+  color: white;
+  text-decoration: none;
+  padding: 14px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-top: 1.5rem;
+}
+
+#peringatan {
+  color: #dd6b20;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 1.25rem;
+  background: #feebc8;
+  padding: 10px 16px;
+  border-radius: 10px;
+  display: inline-block;
+  border: 1px solid #fbd38d;
+}
+
+/* LOADING OVERLAY SERVER */
+#loading {
+  width: 100%;
+  height: 100%;
+  z-index: 9999;
+  background: rgba(255, 255, 255, 0.95);
+  top: 0;
+  left: 0;
+  position: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: #1a202c;
+  font-weight: 700;
+}
+
+.spinner {
+  width: 55px;
+  height: 55px;
+  border: 5px solid #e2e8f0;
+  border-top: 5px solid #ae2437;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 18px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+#cpr {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-top: 30px;
+  margin-bottom: 10px;
+  line-height: 1.6;
+  text-align: center;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.6);
+  width: 100%;
+  max-width: 460px;
+  position: relative;
+  z-index: 5;
+}
+
+/* CONTROLLER AUDIO PREMIUM DI POJOK ATAS LAYAR */
+.audio-control {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #ffffff;
+  color: #2c3e50;
+  border: 2px solid #ae2437;
+  padding: 10px 16px;
+  border-radius: 30px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  z-index: 99999;
+  transition: all 0.2s ease;
+}
+
+/* NOTIF MUSIK MELAYANG */
+#notifMusik {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  z-index: 99999;
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+@media (max-width: 480px) {
+  .container { padding: 2.2rem 1.5rem; border-radius: 22px; }
+  h1 { font-size: 1.3rem; }
+  .audio-control { top: 10px; right: 10px; padding: 8px 12px; font-size: 0.75rem; }
+}
+</style>
+<script src="https://code.jquery.com/jquery-3.7.1.slim.min.js"></script>
+</head>
+<body>
+
+<audio id="audioSekolah" loop preload="auto">
+  <source src="https://rfajri842-rgb.github.io/jinggel09.mp3" type="audio/mpeg">
+</audio>
+
+<button class="audio-control" id="tombolAudio" onclick="toggleMusik(event)">
+  <i id="audioIcon" class="fas fa-volume-mute" style="color:#e74c3c;"></i>
+  <span id="audioText">Aktifkan Musik</span>
+</button>
+
+<div id="notifMusik" onclick="mulaiMusik()">
+  <i class="fas fa-music"></i>
+  Ketuk di sini untuk mengaktifkan musik 🎵
+</div>
+
+<div id="dataUser" style="display:none"></div>
+
+<div id="loading">
+  <div class="spinner"></div>
+  <span>Menghubungkan ke Server Sekolah…</span>
+</div>
+
+<div class="container" id="halaman" style="display:none">
+  <img id="logoSekolah" src="" height="90px" style="margin-bottom:1.4rem; object-fit:contain;">
+
+  <div id="hitungmundur" style="display:none;">
+    <h1>Menuju Pengumuman Kelulusan</h1>
+    <div class="sekolah"></div>
+    <div id="borderHitungMundur">
+      <ul>
+        <li><span id="hari">00</span>hari</li>
+        <li><span id="jam">00</span>jam</li>
+        <li><span id="menit">00</span>menit</li>
+        <li><span id="detik">00</span>detik</li>
+      </ul>
+    </div>
+  </div>
+
+  <div id="konten" style="display:none;">
+    <h1>Login Pengumuman</h1>
+    <div class="sekolah"></div>
+    <div id="login">
+      <div style="text-align:center;"><span id="peringatan" style="display:none;"></span></div>
+      <div class="input-group">
+        <input id="nis" type="text" placeholder="Username" onclick="hapusPeringatan()">
+        <i class="fas fa-user"></i>
+      </div>
+      <div class="input-group">
+        <input id="pass" type="password" placeholder="Password" onclick="hapusPeringatan()" onkeydown="if(event.key==='Enter')doLogin()">
+        <i class="fas fa-key"></i>
+      </div>
+      <div class="tombol" onclick="doLogin()">LOGIN</div>
+    </div>
+  </div>
+
+  <div id="pengumuman" style="display:none;">
+    <h1>Hasil Kelulusan</h1>
+    <div class="sekolah"></div>
+    <div id="borderHasil">
+      <div style="text-align:center;"><img id="fotoSiswa" src="" width="120px" height="120px" style="display:none;"></div>
+      <h2>Nama Lengkap <span id="tampilNama"></span></h2>
+      <h3>NISN <span id="tampilNisn"></span></h3>
+      <h3>Kelas <span id="tampilKelas"></span></h3>
+      <div class="container-lulus">
+        <h2>Status Kelulusan</h2>
+        <div id="tampilLulus"></div>
+      </div>
+      <h3><span id="tampilSKL"></span></h3>
+      <div class="tombol" onclick="keluar()"
+        style="background:linear-gradient(135deg,#7f8c8d,#95a5a6);box-shadow:0 4px 15px rgba(0,0,0,0.15);margin-top:1.2rem;">
+        KELUAR (LOGOUT)
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="cpr"></div>
+
+<script>
+// =============================================
+// URL API Web Apps Script Google
+// =============================================
+var url = 'https://script.google.com/macros/s/AKfycbz_HdO8A8oGUANkg2_KI-JFTPA6Tc4MU0inD2ImUfXGHBo9xHW5JumH91qQPKUJmNczgw/exec';
+
+var dataArray = [];
+var musikMulai = false;
+
+// Fetch data saat halaman dimuat pertama kali
+fetch(url)
+  .then(response => response.json())
+  .then(data => {
+    $("#halaman").show();
+    $("#loading").hide();
+    
+    // Menyimpan pengaturan sekolah ke sessionStorage
+    sessionStorage.setItem('sekolah', data.setting[0]["Nama Sekolah"]);
+    sessionStorage.setItem('alamat', data.setting[0]["Alamat Sekolah"]);
+    sessionStorage.setItem('logo', data.setting[0]["Logo Sekolah"]);
+    sessionStorage.setItem('judul', data.setting[0]["Judul Halaman"]);
+    sessionStorage.setItem('waktu pengumuman', data.setting[0]["Waktu Pengumuman"]);
+    
+    dataArray = data.data;
+    
+    // Simpan semua username yang terdaftar untuk validasi login cepat
+    var usernames = [];
+    data.data.forEach(function(item) {
+      usernames.push(item.Username);
+    });
+    $('#dataUser').text(usernames.join(','));
+    
+    loadSetting();
+  })
+  .catch(error => {
+    console.error('Error:', error);
+    alert('Terjadi kesalahan saat mengambil data. Silakan coba lagi nanti.');
+  });
+
+// =============================================
+// PARTIKEL BINTANG
+// =============================================
+function buatBintang(){
+  for(var i=0; i<22; i++){
+    var b = document.createElement('div');
+    b.className = 'bintang-bg';
+    b.style.left = Math.random() * 100 + 'vw';
+    b.style.animationDelay = Math.random() * 9 + 's';
+    b.style.opacity = Math.random() * 0.6 + 0.2;
+    document.body.appendChild(b);
+  }
+}
+buatBintang();
+
+// =============================================
+// MANAJEMEN MUSIK (Anti-Block Browser)
+// =============================================
+var audio = document.getElementById('audioSekolah');
+
+function jalankanMusikMulus(audioElement) {
+  var playPromise = audioElement.play();
+  if (playPromise !== undefined) {
+    playPromise.then(function() {
+      musikMulai = true;
+      updateTombolUI(true);
+      sembunyikanNotif();
+    })
+    .catch(function(error) {
+      musikMulai = false;
+      updateTombolUI(false);
+      tampilkanNotif();
+      console.log("Autoplay musik diblokir browser, menunggu interaksi user.");
+    });
+  }
+}
+
+function mulaiMusik(){
+  if(!musikMulai){
+    jalankanMusikMulus(audio);
+  }
+}
+
+function toggleMusik(event){
+  if(event) event.stopPropagation();
+  if(audio.paused){
+    jalankanMusikMulus(audio);
+  }else{
+    audio.pause();
+    musikMulai = false;
+    updateTombolUI(false);
+  }
+}
+
+function updateTombolUI(isPlaying) {
+  if(isPlaying) {
+    $("#audioIcon").removeClass("fa-volume-mute").addClass("fa-volume-up").css("color", "#2ecc71");
+    $("#audioText").text("Matikan Musik");
+  } else {
+    $("#audioIcon").removeClass("fa-volume-up").addClass("fa-volume-mute").css("color", "#e74c3c");
+    $("#audioText").text("Aktifkan Musik");
+  }
+}
+
+function tampilkanNotif(){
+  document.getElementById('notifMusik').style.display='flex';
+}
+function sembunyikanNotif(){
+  document.getElementById('notifMusik').style.display='none';
+}
+
+// Coba putar musik secara otomatis saat interaksi pertama user di layar
+['click','touchstart','keydown','scroll'].forEach(function(ev){
+  document.addEventListener(ev, function handler(){
+    if(!musikMulai){ mulaiMusik(); }
+    document.removeEventListener(ev, handler);
+  }, {once:true});
+});
+
+// =============================================
+// CORE SETTING & COUNTDOWN
+// =============================================
+function loadSetting(){
+  var urlLogo = sessionStorage.getItem('logo');
+  var logoSekolah = '';
+  
+  if(urlLogo && urlLogo.match(/[-\w]{25,}/)){
+    var idLogo = urlLogo.match(/[-\w]{25,}/)[0];
+    logoSekolah = 'https://lh3.googleusercontent.com/d/' + idLogo;
+    $('#logoSekolah').attr('src', logoSekolah).show();
+  } else {
+    $('#logoSekolah').hide();
+  }
+
+  $('.sekolah').html(sessionStorage.getItem('sekolah'));
+  var tahunSekarang = new Date().getFullYear();
+  $("#cpr").html("© " + tahunSekarang + " | " + sessionStorage.getItem('sekolah') + "<br/>" + sessionStorage.getItem('alamat'));
+
+  var dateString = sessionStorage.getItem('waktu pengumuman');
+  if(dateString) {
+    var date = new Date(dateString.replace(' ', 'T'));
+    var wa = date.getTime();
+    sessionStorage.setItem('waktuAkhir', wa);
+    loadCountDown();
+  }
+}
+
+function loadCountDown(){
+  var x = setInterval(function() {
+    var waktuAkhir = sessionStorage.getItem('waktuAkhir');
+    var sekarang = new Date().getTime();
+    var selisih = waktuAkhir - sekarang;
+      
+    var hari = Math.floor(selisih / (1000 * 60 * 60 * 24));
+    var jam = Math.floor((selisih % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    var menit = Math.floor((selisih % (1000 * 60 * 60)) / (1000 * 60));
+    var detik = Math.floor((selisih % (1000 * 60)) / 1000);
+      
+    // Validasi apabila element countdown ada di DOM
+    if(document.getElementById("hari")) {
+      document.getElementById("hari").innerHTML = hari < 10 ? "0" + hari : hari;
+      document.getElementById("jam").innerHTML = jam < 10 ? "0" + jam : jam;
+      document.getElementById("menit").innerHTML = menit < 10 ? "0" + menit : menit;
+      document.getElementById("detik").innerHTML = detik < 10 ? "0" + detik : detik;
+    }
+      
+    if (selisih < 0) {
+      clearInterval(x);
+      document.getElementById("hitungmundur").style.display="none";
+      document.getElementById("peringatan").innerHTML = "Silakan Login dengan Username dan Password";
+      document.getElementById("peringatan").style.display="inline-block";
+      document.getElementById("konten").style.display="block";
+    } else {
+      document.getElementById("hitungmundur").style.display="block";
+      document.getElementById("konten").style.display="none";
+    }
+  }, 1000);
+}
+
+// =============================================
+// SISTEM LOGIN & LOGOUT
+// =============================================
+function doLogin(){
+  document.getElementById("loading").style.display="flex";
+  var nis = document.getElementById("nis").value.trim();
+  var pass = document.getElementById("pass").value.trim();
+  
+  if(nis == "" || pass == ""){
+    document.getElementById("loading").style.display="none";
+    document.getElementById("peringatan").innerHTML = "KOLOM TIDAK BOLEH KOSONG";
+    document.getElementById("peringatan").style.display="inline-block";
+    return;
+  }
+  
+  var containerText = document.getElementById("dataUser").innerText;
+  var numbers = containerText ? containerText.split(',') : [];
+  var position = numbers.indexOf(nis);
+  
+  if(position < 0){
+    document.getElementById("loading").style.display="none";
+    document.getElementById("peringatan").innerHTML = "Username Tidak Terdaftar";
+    document.getElementById("peringatan").style.display="inline-block";
+  } else {
+    if(dataArray[position] && dataArray[position].Password == pass){
+      document.getElementById("loading").style.display="none";
+      $('#tampilNama').html(dataArray[position].Nama);
+      $('#tampilNisn').html(dataArray[position].NIS);
+      $('#tampilKelas').html(dataArray[position].Kelas);
+      
+      // Auto putar musik pas login sukses
+      jalankanMusikMulus(audio);
+      
+      var hasile = "";
+      if(dataArray[position].Hasil == "LULUS"){
+        hasile = "<span class='status-lulus'>" + dataArray[position].Hasil + "</span>";
+      } else {
+        hasile = "<span class='status-tidak'>" + dataArray[position].Hasil + "</span>";
+      }
+      $('#tampilLulus').html(hasile);
+      
+      // Cek Foto Siswa
+      if(dataArray[position].Foto && isURL(dataArray[position].Foto)){
+        var urlFotoSiswa = dataArray[position].Foto;
+        var matchFoto = urlFotoSiswa.match(/[-\w]{25,}/);
+        if(matchFoto) {
+          var fotoSiswa = 'https://lh3.googleusercontent.com/d/' + matchFoto[0];
+          $('#fotoSiswa').attr('src', fotoSiswa).show();
+        } else {
+          $('#fotoSiswa').hide();
+        }
+      } else {
+        $('#fotoSiswa').hide();
+      }
+      
+      // Cek SKL Elektronik
+      if(dataArray[position].SKL && isURL(dataArray[position].SKL)){
+        $("#tampilSKL").html("<a href='" + dataArray[position].SKL + "' target='_blank'><i class='fas fa-download'></i> DOWNLOAD SKL ELEKTRONIK</a>");
+      } else {
+        $("#tampilSKL").html("");
+      }
+      
+      document.getElementById("pengumuman").style.display="block";
+      document.getElementById("konten").style.display="none";
+    } else {
+      document.getElementById("loading").style.display="none";
+      document.getElementById("peringatan").innerHTML = "Kata Sandi/Password Salah";
+      document.getElementById("peringatan").style.display="inline-block";
+    }
+  }
+}
+
+function hapusPeringatan(){
+  document.getElementById("peringatan").innerHTML = "Silakan Login dengan Username dan Password";
+  document.getElementById("peringatan").style.display="inline-block";
+}
+
+function keluar(){
+  document.getElementById("nis").value = "";
+  document.getElementById("pass").value = "";
+  document.getElementById("konten").style.display="block";
+  document.getElementById("pengumuman").style.display="none";
+  document.getElementById("peringatan").innerHTML = "Anda telah keluar sistem.";
+  document.getElementById("peringatan").style.display="inline-block";
+}
+
+function isURL(str) {
+  var urlPattern = /^(ftp|http|https):\/\/[^ "]+$/;
+  return urlPattern.test(str);
+}
+</script>
+</body>
+</html>
